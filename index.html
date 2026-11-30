@@ -59,6 +59,8 @@
   .exp-item { display: grid; grid-template-columns: 200px 1fr; gap: 3rem; padding: 2.5rem 0; border-bottom: 1px solid var(--border); }
   .exp-item:first-child { border-top: 1px solid var(--border); }
   .exp-meta { padding-top: 0.25rem; }
+  .exp-logo { display: block; width: 48px; height: 48px; object-fit: contain; background: #fff; border-radius: 8px; padding: 6px; margin-bottom: 1rem; }
+  .exp-logo-mono { display: flex; align-items: center; justify-content: center; padding: 0; background: var(--navy-light); color: var(--amber-light); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.08em; }
   .exp-period { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--amber); margin-bottom: 0.5rem; }
   .exp-company { font-size: 0.8rem; color: var(--muted); }
   .exp-role { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 400; color: var(--cream); margin-bottom: 0.75rem; line-height: 1.2; }
@@ -163,7 +165,7 @@
   <p class="section-label reveal">Experience</p>
   <div class="experience-list">
     <div class="exp-item reveal">
-      <div class="exp-meta"><div class="exp-period">In Progress · 2027</div><div class="exp-company">Graduate Studies</div></div>
+      <div class="exp-meta"><div class="exp-logo exp-logo-mono" aria-hidden="true">MBA</div><div class="exp-period">In Progress · 2027</div><div class="exp-company">Graduate Studies</div></div>
       <div class="exp-content">
         <h3 class="exp-role">MBA, Artificial Intelligence Concentration</h3>
         <p class="exp-desc">Pursuing a Master of Business Administration with a concentration in Artificial Intelligence. Focused on how AI and machine learning are transforming drug development, clinical research, and precision medicine. Expected completion 2027.</p>
@@ -171,7 +173,7 @@
       </div>
     </div>
     <div class="exp-item reveal">
-      <div class="exp-meta"><div class="exp-period">2024 – Present</div><div class="exp-company">Johnson &amp; Johnson Innovative Medicine</div></div>
+      <div class="exp-meta"><img class="exp-logo" src="logos/jnj.png" alt="Johnson &amp; Johnson logo" width="48" height="48"><div class="exp-period">2024 – Present</div><div class="exp-company">Johnson &amp; Johnson Innovative Medicine</div></div>
       <div class="exp-content">
         <h3 class="exp-role">Scientist, Translational Medicine</h3>
         <p class="exp-desc">Joined in August 2024 as a contractor and became a Scientist in May 2025. Delivering translational datasets to support MoA, pathway engagement, and PD/PK modeling for clinical compounds in the IBD, psoriasis, and psoriatic arthritis portfolio. Generating robust clinical biomarker data for dose selection at governance meetings. Supporting RNA extraction, tissue lysate generation, digital spatial profiling (DSP), and single-cell analysis from human clinical FFPE tissue.</p>
@@ -179,7 +181,7 @@
       </div>
     </div>
     <div class="exp-item reveal">
-      <div class="exp-meta"><div class="exp-period">2024</div><div class="exp-company">GSK</div></div>
+      <div class="exp-meta"><img class="exp-logo" src="logos/gsk.webp" alt="GSK logo" width="48" height="48"><div class="exp-period">May – Aug 2024</div><div class="exp-company">GSK</div></div>
       <div class="exp-content">
         <h3 class="exp-role">Biopharmaceutical Manufacturing Associate</h3>
         <p class="exp-desc">Performed production operations including fermentation, cell culture, chromatographic separation, filtration, and concentration under GMP. Operated large-scale automated equipment, monitored critical process parameters, and participated in cross-functional engineering, validation, and Tech Transfer activities.</p>
@@ -187,7 +189,7 @@
       </div>
     </div>
     <div class="exp-item reveal">
-      <div class="exp-meta"><div class="exp-period">2022 – 2024</div><div class="exp-company">QPS</div></div>
+      <div class="exp-meta"><img class="exp-logo" src="logos/qps.webp" alt="QPS logo" width="48" height="48"><div class="exp-period">2022 – 2024</div><div class="exp-company">QPS</div></div>
       <div class="exp-content">
         <h3 class="exp-role">Associate Scientist II</h3>
         <p class="exp-desc">Method development, validation, transfer, and sample analysis of immunogenicity and pharmacokinetic assays using Gyrolab, MSD, and UV-Vis ELISA platforms. Principal investigator on multiple studies, supervising lead analysts and publishing clinical and non-clinical study reports. Trained new hires and managed lab operations under GLP.</p>
@@ -195,7 +197,7 @@
       </div>
     </div>
     <div class="exp-item reveal">
-      <div class="exp-meta"><div class="exp-period">2021 – 2022</div><div class="exp-company">Knights Medical Association</div></div>
+      <div class="exp-meta"><div class="exp-logo exp-logo-mono" aria-hidden="true">KMA</div><div class="exp-period">2021 – 2022</div><div class="exp-company">Knights Medical Association</div></div>
       <div class="exp-content">
         <h3 class="exp-role">Medical Assistant Intern</h3>
         <p class="exp-desc">Assisted attending physicians during patient examination, documented patient history, physical findings, and procedures. Maintained accurate records of physician communication and patient care activities.</p>
